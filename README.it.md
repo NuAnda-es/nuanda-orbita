@@ -1,0 +1,116 @@
+# NuAnda Orbita
+
+**Editor web con SFTP integrato.** NuAnda Orbita è un programma per modificare pagine web con SFTP e FTPS integrati, per Windows e macOS. Apri un file del tuo server, modifica il codice e salva le modifiche dalla stessa applicazione. Se lavori con più siti web, NuAnda Orbita riunisce le connessioni in un unico quadro e organizza i file di ogni progetto in una cartella locale dedicata.
+
+[Pagina del programma e prova gratuita di 3 giorni](https://nuanda2.com/it/software/nuanda-orbita) · In spagnolo: [README.md](README.md) · In catalano: [README.ca.md](README.ca.md)
+
+> In questo repository c'è la documentazione di NuAnda Orbita: cosa fa, domande frequenti e segnalazioni di errori. Qui non si scarica il programma.
+
+![NuAnda Orbita](https://nuanda2.com/img/nuanda-orbita.webp)
+
+## Che cos'è un programma per modificare pagine web con SFTP
+
+Per cambiare una pagina web già pubblicata servono due cose: un editor per toccare il codice e una connessione al server per scaricare e caricare i file. Di solito si usano due programmi, un editor e un client FTP, e si passano i file dall'uno all'altro.
+
+NuAnda Orbita è un programma per modificare pagine web che unisce l'editor e la connessione al server. Apri, modifichi e salvi nella stessa applicazione, senza spostare file tra programmi. Quando salvi un file remoto, le modifiche arrivano sul server e la copia locale si aggiorna.
+
+## Editor HTML con anteprima in diretta
+
+Nei file HTML, NuAnda Orbita ha l'anteprima in diretta. Puoi passare dal codice all'anteprima o alla vista divisa, e vedi il risultato mentre scrivi.
+
+Link, immagini, paragrafi e classi si possono inserire dalla barra degli strumenti, senza scrivere ogni tag. Quando vuoi rifinire un dettaglio, torni al codice.
+
+## Editor di PHP, CSS, JavaScript e altri formati
+
+NuAnda Orbita non si ferma all'HTML. Apre i file che compongono un sito e anche i file di testo che lo accompagnano:
+
+- **Codice web**: HTML, PHP, CSS e JavaScript.
+- **Dati e configurazione**: JSON e XML.
+- **Testo**: Markdown (.md), testo (.txt) e altri formati.
+- E per modificare, evidenziazione della sintassi e ricerca e sostituzione.
+
+## Editor FTP: SFTP e FTPS nello stesso programma
+
+La connessione al server avviene tramite SFTP o FTPS, e le connessioni di tutti i tuoi siti sono in un unico quadro. I server si possono vedere in ordine alfabetico o disposti come preferisci.
+
+- Se la versione del server e la copia locale non coincidono, le confronti e scegli con quale lavorare.
+- Salvi sul server con un clic: le modifiche arrivano e la copia locale si aggiorna.
+- I permessi si cambiano dall'editor.
+- Prima di cancellare un file o spostarlo in un'altra cartella, l'applicazione chiede conferma.
+
+## Un'alternativa a Dreamweaver per modificare sul server
+
+Se lavori con Dreamweaver, importi la configurazione dei tuoi siti in NuAnda Orbita e continui con gli stessi server, senza riscrivere ogni connessione.
+
+Ogni progetto salva i file in una cartella locale dedicata. Hai sempre sul computer una copia di ciò che c'è su ogni sito.
+
+## Editor web per Mac e Windows
+
+NuAnda Orbita funziona su Windows e su macOS, compresi i Mac con chip Apple. Puoi creare un file sul computer e lavorare senza connessione. Quando vuoi pubblicarlo, ti colleghi al sito di destinazione e scegli «Salva sul server».
+
+Se ciò che cerchi non è un programma per modificare pagine web ma qualcuno che si prenda cura del tuo sito, guarda il nostro servizio di manutenzione del sito web.
+
+## Come modificare una pagina web sul server passo dopo passo
+
+1. **Seleziona il sito** nel quadro e collegati tramite SFTP o FTPS.
+2. **Apri il file.** Se la versione del server e la copia locale non coincidono, confrontale e scegli con quale lavorare.
+3. **Modifica il codice** con evidenziazione della sintassi e ricerca e sostituzione, o nella vista in diretta se è HTML.
+4. **Salva sul server** con un clic. Le modifiche arrivano e la copia locale si aggiorna.
+
+
+
+## Cosa fa
+
+- **HTML, PHP, CSS, JavaScript e altro.** Anche Markdown (.md), testo (.txt), JSON, XML e altri formati, con evidenziazione della sintassi e ricerca e sostituzione.
+- **Anteprima in diretta per HTML.** Passi dal codice all'anteprima o alla vista divisa. Link, immagini, paragrafi e classi si inseriscono dalla barra degli strumenti.
+- **Gestione dei siti con SFTP e FTPS.** Vedi i server in ordine alfabetico o nell'ordine che preferisci. Se vieni da Dreamweaver, puoi importare la configurazione dei tuoi siti.
+- **Server e copia locale a confronto.** Quando la versione del server e quella della copia locale non coincidono, le puoi confrontare e scegliere con quale proseguire.
+- **Salvare sul server con un clic.** Salvi un file remoto e le modifiche arrivano sul server, con la copia locale aggiornata nello stesso momento.
+- **Controllo dei file remoti.** I permessi si cambiano dallo stesso editor. E prima di cancellare un file o spostarlo in un'altra cartella, l'applicazione chiede conferma.
+
+## Per chi è
+
+Per sviluppatori, agenzie e responsabili di siti web che gestiscono più siti insieme. Le connessioni di tutti restano in un unico quadro e i file di ogni progetto in una cartella locale dedicata.
+
+## Sistemi
+
+Windows, macOS
+
+## Installazione
+
+**Windows.** L'installatore non ha un certificato di firma del codice: se Windows SmartScreen lo ferma, premi «Ulteriori informazioni» › «Esegui comunque».
+
+**Mac.** L'installatore non ha un certificato Apple: se macOS lo blocca la prima volta, fai clic con il tasto destro sul file e scegli «Apri».
+
+Poi apri il programma e vai in **Impostazioni › Inserisci codice** per attivare il codice ricevuto per email.
+
+## Domande frequenti
+
+**Che differenza c'è con un programma FTP?**  
+Orbita unisce l'editor e la connessione al server. Apri, modifichi e salvi nella stessa applicazione, senza passare file da un programma all'altro.
+
+**Che protocolli usa?**  
+SFTP e FTPS. Le connessioni di tutti i tuoi siti restano riunite in un unico quadro.
+
+**Ha l'anteprima per HTML?**  
+Sì. Nei file HTML puoi passare dal codice all'anteprima o alla vista divisa.
+
+**Posso importare i miei siti di Dreamweaver?**  
+Sì. Se lavori già con Dreamweaver, importi la configurazione dei tuoi siti.
+
+**Posso lavorare senza connessione?**  
+Sì, puoi creare un file sul computer e lavorare senza connessione. Quando vuoi pubblicarlo, ti colleghi al sito di destinazione e scegli «Salva sul server».
+
+**Su quali sistemi funziona?**  
+Su Windows e su macOS, Mac con chip Apple compresi.
+
+**Si può adattare alle esigenze della mia azienda?**  
+Su richiesta sì: adattiamo il programma o ne realizziamo una versione su misura per le tue esigenze, con il servizio di software su misura.
+
+## Hai trovato un errore o vuoi una funzione?
+
+Apri una segnalazione in [Issues](../../issues) indicando versione del programma, sistema e cosa è successo. Non inserire password né dati di accesso.
+
+---
+
+© NuAnda SEO Consulting S.L. · [nuanda2.com/it/](https://nuanda2.com/it/)
