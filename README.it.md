@@ -101,6 +101,9 @@ Sì. Se lavori già con Dreamweaver, importi la configurazione dei tuoi siti.
 **Posso lavorare senza connessione?**  
 Sì, puoi creare un file sul computer e lavorare senza connessione. Quando vuoi pubblicarlo, ti colleghi al sito di destinazione e scegli «Salva sul server».
 
+**In quali lingue è il programma?**  
+In italiano, spagnolo e catalano. Su Windows scegli la lingua all'inizio dell'installazione, sul Mac si usa quella del sistema. Poi puoi cambiarla da Strumenti › Lingua.
+
 **Su quali sistemi funziona?**  
 Su Windows e su macOS, Mac con chip Apple compresi.
 

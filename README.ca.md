@@ -101,6 +101,9 @@ Sí. Si ja treballes amb Dreamweaver, importes la configuració dels teus llocs.
 **Puc treballar sense connexió?**  
 Sí, pots crear un fitxer a l'ordinador i treballar sense connexió. Quan el vulguis publicar, et connectes al lloc de destinació i tries «Desa al servidor».
 
+**En quins idiomes està el programa?**  
+En català, castellà i italià. A Windows tries la llengua en començar la instal·lació i al Mac es fa servir la del sistema. Després la pots canviar a Eines › Llengua.
+
 **En quins sistemes funciona?**  
 A Windows i a macOS, Mac amb xip Apple inclosos.
 
