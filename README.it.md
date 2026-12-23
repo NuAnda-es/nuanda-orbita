@@ -110,6 +110,23 @@ Su Windows e su macOS, Mac con chip Apple compresi.
 **Si può adattare alle esigenze della mia azienda?**  
 Su richiesta sì: adattiamo il programma o ne realizziamo una versione su misura per le tue esigenze, con il servizio di software su misura.
 
+## Novità
+
+**Versione attuale: 0.9.5** (22/12/2026). Tutte le versioni: [CHANGELOG.it.md](CHANGELOG.it.md).
+
+### 0.9.5 · 22/12/2026
+
+- Un clic sul numero di versione nella barra in basso cerca gli aggiornamenti.
+- Su Windows, aggiornamento più sicuro: se qualcosa non riesce, resta la versione di prima, intera.
+
+### 0.9.4 · 22/12/2026
+
+- Solo per Mac: miglioramento interno. Siti, password e impostazioni restano al loro posto.
+
+### 0.9.3 · 22/12/2026
+
+- L'avviso di una versione nuova compare davanti alle altre finestre.
+
 ## Hai trovato un errore o vuoi una funzione?
 
 Apri una segnalazione in [Issues](../../issues) indicando versione del programma, sistema e cosa è successo. Non inserire password né dati di accesso.

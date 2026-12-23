@@ -110,6 +110,23 @@ A Windows i a macOS, Mac amb xip Apple inclosos.
 **Es pot adaptar a les necessitats de la meva empresa?**  
 Sí. Si ens ho demanes, adaptem el programa o en fem una versió a mida per a les teves necessitats. Ho fem amb el servei de programari a mida.
 
+## Novetats
+
+**Versió actual: 0.9.5** (22/12/2026). Totes les versions: [CHANGELOG.ca.md](CHANGELOG.ca.md).
+
+### 0.9.5 · 22/12/2026
+
+- Fes clic al número de versió de la barra inferior per buscar actualitzacions.
+- A Windows, actualització més segura: si alguna cosa falla, es conserva sencera la versió anterior.
+
+### 0.9.4 · 22/12/2026
+
+- Només per a Mac: millora interna. Els llocs, les contrasenyes i la configuració es conserven.
+
+### 0.9.3 · 22/12/2026
+
+- L'avís d'una versió nova apareix davant de les altres finestres.
+
 ## Has trobat un error o vols una funció?
 
 Obre un avís a [Issues](../../issues) indicant la versió del programa, el sistema i què ha passat. No hi posis contrasenyes ni dades d'accés.

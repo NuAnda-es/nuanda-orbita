@@ -107,6 +107,23 @@ En español, catalán e italiano. En Windows eliges el idioma al empezar la inst
 **¿En qué sistemas funciona?**  
 En Windows y en macOS, Mac con chip Apple incluidos.
 
+## Novedades
+
+**Versión actual: 0.9.5** (22/12/2026). Todas las versiones: [CHANGELOG.md](CHANGELOG.md).
+
+### 0.9.5 · 22/12/2026
+
+- Haz clic en el número de versión de la barra inferior para buscar actualizaciones.
+- En Windows, actualización más segura: si algo falla, se conserva entera la versión anterior.
+
+### 0.9.4 · 22/12/2026
+
+- Solo para Mac: mejora interna. Los sitios, las contraseñas y los ajustes se conservan.
+
+### 0.9.3 · 22/12/2026
+
+- El aviso de una versión nueva aparece delante de las demás ventanas.
+
 ## ¿Has encontrado un error o quieres una función?
 
 Abre un aviso en [Issues](../../issues) indicando versión del programa, sistema y qué ha pasado. No pongas contraseñas ni datos de acceso.
