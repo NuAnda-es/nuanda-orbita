@@ -29,6 +29,8 @@ NuAnda Orbita no es queda en l'HTML. Obre els fitxers que formen una web i tamb�
 - **Text**: Markdown (.md), text (.txt) i altres formats.
 - I per editar, ressaltat de sintaxi i cerca i substitució.
 
+Si el teu web està fet amb WordPress, abans de tocar el codi llegeix com actualitzar a WordPress 7.2.
+
 ## Editor FTP: SFTP i FTPS en el mateix programa
 
 La connexió al servidor va per SFTP o FTPS, i les connexions de tots els teus llocs són en un sol quadre. Els servidors es poden veure per ordre alfabètic o col·locats com prefereixis.
@@ -57,13 +59,11 @@ Si el que busques no és un programa per editar pàgines web sinó algú que cui
 3. **Edita el codi** amb ressaltat de sintaxi i cerca i substitució, o a la vista en directe si és HTML.
 4. **Desa al servidor** amb un clic. Els canvis pugen i la còpia local s'actualitza.
 
-
-
 ## Què fa
 
 - **HTML, PHP, CSS, JavaScript i més.** També Markdown (.md), text (.txt), JSON, XML i altres formats, amb ressaltat de sintaxi i cerca i substitució.
 - **Vista en directe per a HTML.** Passes del codi a la vista prèvia o a la vista dividida. Enllaços, imatges, paràgrafs i classes s'insereixen des de la barra d'eines.
-- **Gestió de llocs amb SFTP i FTPS.** Veus els servidors per ordre alfabètic o en l'ordre que prefereixis. Si véns de Dreamweaver, pots importar la configuració dels teus llocs.
+- **Gestió de llocs amb SFTP i FTPS.** Veus els servidors per ordre alfabètic o en l'ordre que prefereixis. Si vens de Dreamweaver, pots importar la configuració dels teus llocs.
 - **Servidor i còpia local, comparats.** Quan la versió del servidor i la de la còpia local no coincideixen, les pots comparar i triar amb quina continuar.
 - **Desar al servidor amb un clic.** Deses un fitxer remot i els canvis pugen al servidor, amb la còpia local actualitzada alhora.
 - **Control de fitxers remots.** Els permisos es canvien des del mateix editor. I abans d'esborrar un fitxer o moure'l de carpeta, l'aplicació et demana confirmació.
@@ -80,7 +80,7 @@ Windows, macOS
 
 **Windows.** L'instal·lador no porta certificat de signatura de codi: si Windows SmartScreen l'atura, prem «Més informació» › «Executa igualment».
 
-**Mac.** L'instal·lador no porta certificat d'Apple: si macOS el bloqueja la primera vegada, fes clic amb el botó dret al fitxer i tria «Obre».
+**Mac.** L'instal·lador no porta certificat d'Apple: si macOS el bloqueja la primera vegada, ves a Configuració del Sistema › Privacitat i seguretat i prem «Obre igualment».
 
 Després obre el programa i ves a **Configuració › Introdueix el codi** per activar el codi que reps per correu.
 
@@ -112,18 +112,18 @@ Sí. Si ens ho demanes, adaptem el programa o en fem una versió a mida per a le
 
 ## Novetats
 
-**Versió actual: 0.9.5** (22/12/2026). Totes les versions: [CHANGELOG.ca.md](CHANGELOG.ca.md).
+**Versió actual: 0.9.5.** Totes les versions: [CHANGELOG.ca.md](CHANGELOG.ca.md).
 
-### 0.9.5 · 22/12/2026
+### 0.9.5
 
 - Fes clic al número de versió de la barra inferior per buscar actualitzacions.
 - A Windows, actualització més segura: si alguna cosa falla, es conserva sencera la versió anterior.
 
-### 0.9.4 · 22/12/2026
+### 0.9.4
 
 - Només per a Mac: millora interna. Els llocs, les contrasenyes i la configuració es conserven.
 
-### 0.9.3 · 22/12/2026
+### 0.9.3
 
 - L'avís d'una versió nova apareix davant de les altres finestres.
 

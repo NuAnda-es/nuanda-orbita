@@ -29,6 +29,8 @@ NuAnda Orbita no se queda en el HTML. Abre los archivos que forman una web y tam
 - **Texto**: Markdown (.md), texto (.txt) y otros formatos.
 - Y para editar, resaltado de sintaxis y búsqueda y reemplazo.
 
+Si tu web está hecha con WordPress, antes de tocar el código lee cómo actualizar a WordPress 7.2.
+
 ## Editor FTP: SFTP y FTPS en el mismo programa
 
 La conexión al servidor va por SFTP o FTPS, y las conexiones de todos tus sitios están en un solo panel. Los servidores se pueden ver por orden alfabético o colocados como tú prefieras.
@@ -57,8 +59,6 @@ Si lo que buscas no es un programa para editar páginas web sino alguien que cui
 3. **Edita el código** con resaltado de sintaxis y búsqueda y reemplazo, o en la vista en vivo si es HTML.
 4. **Guarda en el servidor** con un clic. Los cambios suben y la copia local se actualiza.
 
-
-
 ## Qué hace
 
 - **HTML, PHP, CSS, JavaScript y más.** También Markdown (.md), texto (.txt), JSON, XML y otros formatos, con resaltado de sintaxis y búsqueda y reemplazo.
@@ -80,7 +80,7 @@ Windows, macOS
 
 **Windows.** El instalador no lleva certificado de firma de código: si Windows SmartScreen lo detiene, pulsa «Más información» › «Ejecutar de todas formas».
 
-**Mac.** El instalador no lleva certificado de Apple: si macOS lo bloquea la primera vez, haz clic con el botón derecho en el archivo y elige «Abrir».
+**Mac.** El instalador no lleva certificado de Apple: si macOS lo bloquea la primera vez, ve a Ajustes del Sistema › Privacidad y seguridad y pulsa «Abrir igualmente».
 
 Después abre el programa y ve a **Ajustes › Introducir código** para activar el código que recibes por correo.
 
@@ -109,18 +109,18 @@ En Windows y en macOS, Mac con chip Apple incluidos.
 
 ## Novedades
 
-**Versión actual: 0.9.5** (22/12/2026). Todas las versiones: [CHANGELOG.md](CHANGELOG.md).
+**Versión actual: 0.9.5.** Todas las versiones: [CHANGELOG.md](CHANGELOG.md).
 
-### 0.9.5 · 22/12/2026
+### 0.9.5
 
 - Haz clic en el número de versión de la barra inferior para buscar actualizaciones.
 - En Windows, actualización más segura: si algo falla, se conserva entera la versión anterior.
 
-### 0.9.4 · 22/12/2026
+### 0.9.4
 
 - Solo para Mac: mejora interna. Los sitios, las contraseñas y los ajustes se conservan.
 
-### 0.9.3 · 22/12/2026
+### 0.9.3
 
 - El aviso de una versión nueva aparece delante de las demás ventanas.
 
