@@ -1,5 +1,10 @@
 # Novetats de NuAnda Orbita
 
+## 0.14.3
+
+- Acobla el xat com els panells de Dreamweaver: arrossega'l damunt, sota o al costat dels fitxers, o deixa'l com a pestanya.
+- La separació entre els fitxers i l'assistent es veu millor.
+
 ## 0.14.2
 
 - L'assistent d'IA és ara sota els fitxers del servidor, a la mateixa columna, i el codi té més espai.

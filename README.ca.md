@@ -6,7 +6,7 @@
 
 > En aquest repositori hi ha la documentació de NuAnda Orbita: què fa, preguntes freqüents i avisos d'errors. Aquí no es descarrega el programa.
 
-![NuAnda Orbita](https://nuanda2.com/img/nuanda-orbita.webp)
+![NuAnda Orbita](https://nuanda2.com/img/nuanda-orbita-portada-ca.webp)
 
 ## Què és un programa per editar pàgines web amb SFTP
 
@@ -103,7 +103,12 @@ Només el servei que hagis triat, segons les seves condicions. En enviar una pre
 
 ## Novetats
 
-**Versió actual: 0.14.2.** Totes les versions: [CHANGELOG.ca.md](CHANGELOG.ca.md).
+**Versió actual: 0.14.3.** Totes les versions: [CHANGELOG.ca.md](CHANGELOG.ca.md).
+
+### 0.14.3
+
+- Acobla el xat com els panells de Dreamweaver: arrossega'l damunt, sota o al costat dels fitxers, o deixa'l com a pestanya.
+- La separació entre els fitxers i l'assistent es veu millor.
 
 ### 0.14.2
 
@@ -116,13 +121,6 @@ Només el servei que hagis triat, segons les seves condicions. En enviar una pre
 - L'assistent d'IA té un disseny nou, amb les línies tretes i afegides en vermell i verd.
 - També pots parlar en lloc d'escriure: prem el micròfon, parla i revisa el text abans d'enviar-lo.
 - La primera vegada, i només si ho acceptes, es descarreguen 252 MB des de huggingface.co; després el reconeixement de veu funciona al teu ordinador i la teva veu no s'envia a ningú.
-
-### 0.13.1
-
-- L'assistent d'IA llegeix el fitxer que tens obert, també amb els canvis sense desar: pregunta-li què fa o demana-li un canvi.
-- Modifica només les línies necessàries i te les ensenya abans d'aplicar-les.
-- Les pàgines senceres s'obren en una pestanya nova amb la previsualització al costat.
-- Els fitxers amb contrasenyes, com configuration.php, no s'envien sols.
 
 ## Has trobat un error o vols una funció?
 

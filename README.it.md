@@ -6,7 +6,7 @@
 
 > In questo repository c'è la documentazione di NuAnda Orbita: cosa fa, domande frequenti e segnalazioni di errori. Qui non si scarica il programma.
 
-![NuAnda Orbita](https://nuanda2.com/img/nuanda-orbita.webp)
+![NuAnda Orbita](https://nuanda2.com/img/nuanda-orbita-portada-it.webp)
 
 ## Che cos'è un programma per modificare pagine web con SFTP
 
@@ -103,7 +103,12 @@ Solo il servizio che hai scelto, secondo le sue condizioni. Quando invii una dom
 
 ## Novità
 
-**Versione attuale: 0.14.2.** Tutte le versioni: [CHANGELOG.it.md](CHANGELOG.it.md).
+**Versione attuale: 0.14.3.** Tutte le versioni: [CHANGELOG.it.md](CHANGELOG.it.md).
+
+### 0.14.3
+
+- Aggancia la chat come i pannelli di Dreamweaver: trascinala sopra, sotto o accanto ai file, oppure tienila come linguetta.
+- La divisione tra i file e l'assistente si vede meglio.
 
 ### 0.14.2
 
@@ -116,13 +121,6 @@ Solo il servizio che hai scelto, secondo le sue condizioni. Quando invii una dom
 - L'assistente IA ha un aspetto nuovo, con le righe tolte e aggiunte in rosso e in verde.
 - Puoi anche parlare invece di scrivere: premi il microfono, parla e rileggi il testo prima di inviarlo.
 - La prima volta, e solo se accetti, si scaricano 252 MB da huggingface.co; poi il riconoscimento vocale funziona sul tuo computer e la tua voce non viene inviata a nessuno.
-
-### 0.13.1
-
-- L'assistente IA legge il file aperto, anche con le modifiche non salvate: chiedigli che cosa fa o chiedi un cambiamento.
-- Modifica solo le righe necessarie e te le mostra prima di applicarle.
-- Le pagine intere si aprono in una scheda nuova con l'anteprima accanto.
-- I file con password, come configuration.php, non partono da soli.
 
 ## Hai trovato un errore o vuoi una funzione?
 

@@ -1,5 +1,10 @@
 # Novedades de NuAnda Orbita
 
+## 0.14.3
+
+- Acopla el chat como los paneles de Dreamweaver: arrástralo encima, debajo o al lado de los archivos, o déjalo como pestaña.
+- La separación entre los archivos y el asistente se ve mejor.
+
 ## 0.14.2
 
 - El asistente de IA está ahora debajo de los archivos del servidor, en la misma columna, y el código tiene más espacio.
