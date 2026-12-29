@@ -86,29 +86,8 @@ Després obre el programa i ves a **Configuració › Introdueix el codi** per a
 
 ## Preguntes freqüents
 
-**Quina diferència hi ha amb un programa de FTP?**  
-Orbita uneix l'editor i la connexió al servidor. Obres, edites i deses a la mateixa aplicació, sense passar fitxers d'un programa a un altre.
-
-**Quins protocols fa servir?**  
-SFTP i FTPS. Les connexions de tots els teus llocs queden reunides en un sol quadre.
-
-**Té vista prèvia per a HTML?**  
-Sí. Als fitxers HTML pots passar del codi a la vista prèvia o a la vista dividida.
-
-**Puc importar els meus llocs de Dreamweaver?**  
-Sí. Si ja treballes amb Dreamweaver, importes la configuració dels teus llocs.
-
-**Puc treballar sense connexió?**  
-Sí, pots crear un fitxer a l'ordinador i treballar sense connexió. Quan el vulguis publicar, et connectes al lloc de destinació i tries «Desa al servidor».
-
 **En quins idiomes està el programa?**  
 En català, castellà i italià. A Windows tries la llengua en començar la instal·lació i al Mac es fa servir la del sistema. Després la pots canviar a Eines › Llengua.
-
-**En quins sistemes funciona?**  
-A Windows 10 i 11, i als Mac amb xip Apple (M1 o posterior) amb macOS 13 o posterior. No funciona als Mac amb processador Intel.
-
-**Es pot adaptar a les necessitats de la meva empresa?**  
-Sí. Si ens ho demanes, adaptem el programa o en fem una versió a mida per a les teves necessitats. Ho fem amb el servei de programari a mida.
 
 **Què passa quan s'acaba la prova?**  
 El programa es bloqueja fins que introdueixes un codi de llicència. Si estaves treballant, abans pots desar el que tens obert. Els teus fitxers i llocs no s'esborren.
@@ -119,15 +98,18 @@ L'instal·lador encara no porta la signatura de pagament de Microsoft ni d'Apple
 **Quant costa comparat amb Dreamweaver?**  
 Orbita costa 69 € l'any més IVA (83,49 € amb el 21 %). Dreamweaver costa 27 €/mes amb IVA en el pla anual, 324 € l'any (preu d'Adobe Espanya consultat el 29/12/2026). Orbita no té vista en viu per a PHP ni disseny visual: si els necessites, Dreamweaver continua sent l'opció adequada.
 
-**Què necessito per fer servir la intel·ligència artificial?**  
-Una clau API d'Anthropic (Claude), OpenAI (ChatGPT), Google Gemini, Mistral, Groq, DeepSeek, OpenRouter o un altre servei compatible amb OpenAI. Pagues a aquest servei el que fas servir; les subscripcions ChatGPT Plus i Claude Pro no inclouen la clau. També funciona amb un programa instal·lat a l'ordinador, com ara Ollama. La IA és opcional: sense ella, la resta d'Orbita funciona igual.
-
 **Qui veu el codi que envio a la IA?**  
-Només el servei que hagis triat, segons les seves condicions. En enviar una pregunta també s'envia el fitxer obert; si tries «Només la sol·licitud», no. Els fitxers amb contrasenyes, com configuration.php, no s'envien sols. Tot va directament del teu ordinador a aquest servei, sense passar per NuAnda. La clau es queda al teu ordinador i només s'envia a aquest servei.
+Només el servei que hagis triat, segons les seves condicions. En enviar una pregunta també s'envia el fitxer obert; si tries «Només la sol·licitud», no. Els fitxers amb contrasenyes, com configuration.php, no s'envien sols. Tot va directament del teu ordinador a aquest servei, sense passar per NuAnda. La clau es queda al teu ordinador i només s'envia a aquest servei. Si dictes amb el micròfon, la veu es converteix en text al teu ordinador i l'àudio no s'envia a ningú.
 
 ## Novetats
 
-**Versió actual: 0.13.1.** Totes les versions: [CHANGELOG.ca.md](CHANGELOG.ca.md).
+**Versió actual: 0.14.0.** Totes les versions: [CHANGELOG.ca.md](CHANGELOG.ca.md).
+
+### 0.14.0
+
+- L'assistent d'IA té un disseny nou: una columna a la dreta, amb les línies tretes i afegides en vermell i verd.
+- També pots parlar en lloc d'escriure: prem el micròfon, parla i revisa el text abans d'enviar-lo.
+- La primera vegada, i només si ho acceptes, es descarreguen 252 MB des de huggingface.co; després el reconeixement de veu funciona al teu ordinador i la teva veu no s'envia a ningú.
 
 ### 0.13.1
 
@@ -144,11 +126,6 @@ Només el servei que hagis triat, segons les seves condicions. En enviar una pre
 - Comprovació del lloc després de cada canvi, amb avís si deixa d'obrir-se. Cal indicar l'adreça pública del lloc.
 - Còpia de seguretat de la llista de llocs. Les contrasenyes només s'hi inclouen si protegeixes el fitxer amb una contrasenya.
 - Una resposta errònia del servidor de llicències ja no bloqueja una llicència vàlida.
-
-### 0.9.5
-
-- Fes clic al número de versió de la barra inferior per buscar actualitzacions.
-- A Windows, actualització més segura: si alguna cosa falla, es conserva sencera la versió anterior.
 
 ## Has trobat un error o vols una funció?
 

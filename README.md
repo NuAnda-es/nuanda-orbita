@@ -86,26 +86,8 @@ Después abre el programa y ve a **Ajustes › Introducir código** para activar
 
 ## Preguntas frecuentes
 
-**¿Qué diferencia hay con un programa de FTP?**  
-Orbita junta el editor y la conexión al servidor. Abres, editas y guardas en la misma aplicación, sin pasar archivos de un programa a otro.
-
-**¿Qué protocolos usa?**  
-SFTP y FTPS. Las conexiones de todos tus sitios quedan reunidas en un solo panel.
-
-**¿Tiene vista previa para HTML?**  
-La tiene. En los archivos HTML puedes pasar del código a la vista previa o a la vista dividida.
-
-**¿Puedo importar mis sitios de Dreamweaver?**  
-Puedes. Si ya trabajas con Dreamweaver, importas la configuración de tus sitios.
-
-**¿Puedo trabajar sin conexión?**  
-Sí, puedes crear un archivo en tu ordenador y trabajar sin conexión. Cuando quieras publicarlo, te conectas al sitio de destino y eliges «Guardar en el servidor».
-
 **¿En qué idiomas está el programa?**  
 En español, catalán e italiano. En Windows eliges el idioma al empezar la instalación y en Mac se usa el del sistema. Después lo puedes cambiar en Herramientas › Idioma.
-
-**¿En qué sistemas funciona?**  
-En Windows 10 y 11, y en los Mac con chip Apple (M1 o posterior) con macOS 13 o posterior. No funciona en los Mac con procesador Intel.
 
 **¿Qué pasa cuando termina la prueba?**  
 El programa se bloquea hasta que introduces un código de licencia. Si estabas trabajando, antes puedes guardar lo que tienes abierto. Tus archivos y sitios no se borran.
@@ -116,15 +98,18 @@ El instalador todavía no lleva la firma de pago de Microsoft ni de Apple, por e
 **¿Cuánto cuesta frente a Dreamweaver?**  
 Orbita cuesta 69 € al año más IVA (83,49 € con el 21 %). Dreamweaver cuesta 27 €/mes con IVA en el plan anual, 324 € al año (precio de Adobe España consultado el 29/12/2026). Orbita no tiene vista en vivo para PHP ni diseño visual: si los necesitas, Dreamweaver sigue siendo la opción adecuada.
 
-**¿Qué necesito para usar la inteligencia artificial?**  
-Una clave API de Anthropic (Claude), OpenAI (ChatGPT), Google Gemini, Mistral, Groq, DeepSeek, OpenRouter u otro servicio compatible con OpenAI. Pagas a ese servicio por lo que usas; las suscripciones ChatGPT Plus y Claude Pro no incluyen la clave. También funciona con un programa instalado en tu ordenador, como Ollama. La IA es opcional: sin ella, el resto de Orbita funciona igual.
-
 **¿Quién ve el código que envío a la IA?**  
-Solo el servicio que hayas elegido, según sus condiciones. Al enviar una pregunta también se envía el archivo abierto; si eliges «Solo la petición», no. Los archivos con contraseñas, como configuration.php, no se envían solos. Todo va directamente de tu ordenador a ese servicio, sin pasar por NuAnda. La clave se queda en tu ordenador y solo se envía a ese servicio.
+Solo el servicio que hayas elegido, según sus condiciones. Al enviar una pregunta también se envía el archivo abierto; si eliges «Solo la petición», no. Los archivos con contraseñas, como configuration.php, no se envían solos. Todo va directamente de tu ordenador a ese servicio, sin pasar por NuAnda. La clave se queda en tu ordenador y solo se envía a ese servicio. Si dictas con el micrófono, la voz se convierte en texto en tu ordenador y el audio no se envía a nadie.
 
 ## Novedades
 
-**Versión actual: 0.13.1.** Todas las versiones: [CHANGELOG.md](CHANGELOG.md).
+**Versión actual: 0.14.0.** Todas las versiones: [CHANGELOG.md](CHANGELOG.md).
+
+### 0.14.0
+
+- El asistente de IA tiene un diseño nuevo: una columna a la derecha, con las líneas quitadas y añadidas en rojo y verde.
+- También puedes hablar en lugar de escribir: pulsa el micrófono, habla y revisa el texto antes de enviarlo.
+- La primera vez, y solo si lo aceptas, se descargan 252 MB desde huggingface.co; después el reconocimiento de voz funciona en tu ordenador y tu voz no se envía a nadie.
 
 ### 0.13.1
 
@@ -141,11 +126,6 @@ Solo el servicio que hayas elegido, según sus condiciones. Al enviar una pregun
 - Comprobación del sitio después de cada cambio, con aviso si deja de abrirse. Hace falta indicar la dirección pública del sitio.
 - Copia de seguridad de la lista de sitios. Las contraseñas solo se incluyen si proteges el archivo con una contraseña.
 - Una respuesta errónea del servidor de licencias ya no bloquea una licencia válida.
-
-### 0.9.5
-
-- Haz clic en el número de versión de la barra inferior para buscar actualizaciones.
-- En Windows, actualización más segura: si algo falla, se conserva entera la versión anterior.
 
 ## ¿Has encontrado un error o quieres una función?
 

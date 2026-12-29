@@ -1,5 +1,11 @@
 # Novità di NuAnda Orbita
 
+## 0.14.0
+
+- L'assistente IA ha un aspetto nuovo: una colonna a destra, con le righe tolte e aggiunte in rosso e in verde.
+- Puoi anche parlare invece di scrivere: premi il microfono, parla e rileggi il testo prima di inviarlo.
+- La prima volta, e solo se accetti, si scaricano 252 MB da huggingface.co; poi il riconoscimento vocale funziona sul tuo computer e la tua voce non viene inviata a nessuno.
+
 ## 0.13.1
 
 - L'assistente IA legge il file aperto, anche con le modifiche non salvate: chiedigli che cosa fa o chiedi un cambiamento.

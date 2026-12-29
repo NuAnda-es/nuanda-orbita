@@ -1,5 +1,11 @@
 # Novetats de NuAnda Orbita
 
+## 0.14.0
+
+- L'assistent d'IA té un disseny nou: una columna a la dreta, amb les línies tretes i afegides en vermell i verd.
+- També pots parlar en lloc d'escriure: prem el micròfon, parla i revisa el text abans d'enviar-lo.
+- La primera vegada, i només si ho acceptes, es descarreguen 252 MB des de huggingface.co; després el reconeixement de veu funciona al teu ordinador i la teva veu no s'envia a ningú.
+
 ## 0.13.1
 
 - L'assistent d'IA llegeix el fitxer que tens obert, també amb els canvis sense desar: pregunta-li què fa o demana-li un canvi.

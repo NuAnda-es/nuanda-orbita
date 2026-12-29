@@ -86,29 +86,8 @@ Poi apri il programma e vai in **Impostazioni › Inserisci codice** per attivar
 
 ## Domande frequenti
 
-**Che differenza c'è con un programma FTP?**  
-Orbita unisce l'editor e la connessione al server. Apri, modifichi e salvi nella stessa applicazione, senza passare file da un programma all'altro.
-
-**Che protocolli usa?**  
-SFTP e FTPS. Le connessioni di tutti i tuoi siti restano riunite in un unico quadro.
-
-**Ha l'anteprima per HTML?**  
-Sì. Nei file HTML puoi passare dal codice all'anteprima o alla vista divisa.
-
-**Posso importare i miei siti di Dreamweaver?**  
-Sì. Se lavori già con Dreamweaver, importi la configurazione dei tuoi siti.
-
-**Posso lavorare senza connessione?**  
-Sì, puoi creare un file sul computer e lavorare senza connessione. Quando vuoi pubblicarlo, ti colleghi al sito di destinazione e scegli «Salva sul server».
-
 **In quali lingue è il programma?**  
 In italiano, spagnolo e catalano. Su Windows scegli la lingua all'inizio dell'installazione, sul Mac si usa quella del sistema. Poi puoi cambiarla da Strumenti › Lingua.
-
-**Su quali sistemi funziona?**  
-Su Windows 10 e 11, e sui Mac con chip Apple (M1 o successivo) con macOS 13 o successivo. Non funziona sui Mac con processore Intel.
-
-**Si può adattare alle esigenze della mia azienda?**  
-Su richiesta sì: adattiamo il programma o ne realizziamo una versione su misura per le tue esigenze, con il servizio di software su misura.
 
 **Che cosa succede quando finisce la prova?**  
 Il programma si blocca finché non inserisci un codice di licenza. Se stavi lavorando, prima puoi salvare quello che hai aperto. File e siti non si cancellano.
@@ -119,15 +98,18 @@ L'installatore non ha ancora la firma a pagamento di Microsoft e di Apple, per q
 **Quanto costa rispetto a Dreamweaver?**  
 Orbita costa 69 € l'anno più IVA (83,49 € con il 21%). Dreamweaver costa 27 €/mese IVA compresa nel piano annuale, 324 € l'anno (prezzo di Adobe Spagna letto il 29/12/2026). Orbita non ha l'anteprima dal vivo per PHP né la progettazione visuale: se ti servono, Dreamweaver resta la scelta giusta.
 
-**Che cosa serve per usare l'intelligenza artificiale?**  
-Una chiave API di Anthropic (Claude), OpenAI (ChatGPT), Google Gemini, Mistral, Groq, DeepSeek, OpenRouter o un altro servizio compatibile con OpenAI. Paghi a quel servizio quello che usi; gli abbonamenti ChatGPT Plus e Claude Pro non comprendono la chiave. Funziona anche con un programma installato sul computer, come Ollama. L'IA è facoltativa: senza, il resto di Orbita funziona allo stesso modo.
-
 **Chi vede il codice che invio all'IA?**  
-Solo il servizio che hai scelto, secondo le sue condizioni. Quando invii una domanda parte anche il file aperto; se scegli «Solo richiesta», no. I file con password, come configuration.php, non partono da soli. Tutto va direttamente dal tuo computer a quel servizio, senza passare da NuAnda. La chiave resta sul tuo computer e si invia solo a quel servizio.
+Solo il servizio che hai scelto, secondo le sue condizioni. Quando invii una domanda parte anche il file aperto; se scegli «Solo richiesta», no. I file con password, come configuration.php, non partono da soli. Tutto va direttamente dal tuo computer a quel servizio, senza passare da NuAnda. La chiave resta sul tuo computer e si invia solo a quel servizio. Se detti con il microfono, la voce diventa testo sul tuo computer e l'audio non viene inviato a nessuno.
 
 ## Novità
 
-**Versione attuale: 0.13.1.** Tutte le versioni: [CHANGELOG.it.md](CHANGELOG.it.md).
+**Versione attuale: 0.14.0.** Tutte le versioni: [CHANGELOG.it.md](CHANGELOG.it.md).
+
+### 0.14.0
+
+- L'assistente IA ha un aspetto nuovo: una colonna a destra, con le righe tolte e aggiunte in rosso e in verde.
+- Puoi anche parlare invece di scrivere: premi il microfono, parla e rileggi il testo prima di inviarlo.
+- La prima volta, e solo se accetti, si scaricano 252 MB da huggingface.co; poi il riconoscimento vocale funziona sul tuo computer e la tua voce non viene inviata a nessuno.
 
 ### 0.13.1
 
@@ -144,11 +126,6 @@ Solo il servizio che hai scelto, secondo le sue condizioni. Quando invii una dom
 - Controllo del sito dopo ogni modifica, con avviso se non si apre più. Serve l'indirizzo pubblico del sito.
 - Copia di sicurezza dell'elenco dei siti. Le password ci sono solo se proteggi il file con una password.
 - Una risposta sbagliata del server delle licenze non blocca più una licenza valida.
-
-### 0.9.5
-
-- Un clic sul numero di versione nella barra in basso cerca gli aggiornamenti.
-- Su Windows, aggiornamento più sicuro: se qualcosa non riesce, resta la versione di prima, intera.
 
 ## Hai trovato un errore o vuoi una funzione?
 
