@@ -38,7 +38,7 @@ La connexió al servidor va per SFTP o FTPS, i les connexions de tots els teus l
 - Si la versió del servidor i la còpia local no coincideixen, les compares i tries amb quina treballar.
 - Deses al servidor amb un clic: els canvis pugen i la còpia local s'actualitza.
 - Els permisos es canvien des de l'editor.
-- Abans d'esborrar un fitxer o moure'l a una altra carpeta, l'aplicació et demana confirmació.
+- Abans d'esborrar un fitxer o moure'l a una altra carpeta, l'aplicació et demana confirmació. Dels que esborres en desa una còpia.
 
 ## Una alternativa a Dreamweaver per editar al servidor
 
@@ -66,7 +66,7 @@ Si el que busques no és un programa per editar pàgines web sinó algú que cui
 - **Gestió de llocs amb SFTP i FTPS.** Veus els servidors per ordre alfabètic o en l'ordre que prefereixis. Si vens de Dreamweaver, pots importar la configuració dels teus llocs.
 - **Servidor i còpia local, comparats.** Quan la versió del servidor i la de la còpia local no coincideixen, les pots comparar i triar amb quina continuar.
 - **Desar al servidor amb un clic.** Deses un fitxer remot i els canvis pugen al servidor, amb la còpia local actualitzada alhora.
-- **Control de fitxers remots.** Els permisos es canvien des del mateix editor. I abans d'esborrar un fitxer o moure'l de carpeta, l'aplicació et demana confirmació.
+- **Control de fitxers remots.** Els permisos es canvien des del mateix editor. Abans d'esborrar un fitxer, l'aplicació et demana confirmació i en desa una còpia: el pots recuperar des de Lloc › Fitxers eliminats.
 
 ## Per a qui és
 
@@ -119,9 +119,24 @@ L'instal·lador encara no porta la signatura de pagament de Microsoft ni d'Apple
 **Quant costa comparat amb Dreamweaver?**  
 Orbita costa 69 € l'any més IVA (83,49 € amb el 21 %). Dreamweaver costa 27 €/mes amb IVA en el pla anual, 324 € l'any (preu d'Adobe Espanya consultat el 29/12/2026). Orbita no té vista en viu per a PHP ni disseny visual: si els necessites, Dreamweaver continua sent l'opció adequada.
 
+**Què necessito per fer servir la intel·ligència artificial?**  
+Una clau API d'Anthropic (Claude), OpenAI (ChatGPT), Google Gemini, Mistral, Groq, DeepSeek, OpenRouter o un altre servei compatible amb OpenAI. Pagues a aquest servei el que fas servir; les subscripcions ChatGPT Plus i Claude Pro no inclouen la clau. També funciona amb un programa instal·lat a l'ordinador, com ara Ollama. La IA és opcional: sense ella, la resta d'Orbita funciona igual.
+
+**Qui veu el codi que envio a la IA?**  
+Només el servei que hagis triat, segons les seves condicions. La pregunta i el codi van directament del teu ordinador a aquest servei, sense passar per NuAnda. La clau es queda al teu ordinador i només s'envia a aquest servei.
+
 ## Novetats
 
-**Versió actual: 0.9.5.** Totes les versions: [CHANGELOG.ca.md](CHANGELOG.ca.md).
+**Versió actual: 0.12.0.** Totes les versions: [CHANGELOG.ca.md](CHANGELOG.ca.md).
+
+### 0.12.0
+
+- Assistent d'IA amb la teva pròpia clau d'Anthropic, OpenAI, Google Gemini, Mistral, Groq, DeepSeek, OpenRouter o un altre servei compatible amb OpenAI. També amb programes del teu ordinador, com ara Ollama.
+- Canvis recents: desfàs un fitxer o un grup sencer.
+- Fitxers eliminats: Orbita desa una còpia del que esborres al servidor i ho pots recuperar.
+- Comprovació del lloc després de cada canvi, amb avís si deixa d'obrir-se. Cal indicar l'adreça pública del lloc.
+- Còpia de seguretat de la llista de llocs. Les contrasenyes només s'hi inclouen si protegeixes el fitxer amb una contrasenya.
+- Una resposta errònia del servidor de llicències ja no bloqueja una llicència vàlida.
 
 ### 0.9.5
 
@@ -131,10 +146,6 @@ Orbita costa 69 € l'any més IVA (83,49 € amb el 21 %). Dreamweaver costa 27
 ### 0.9.4
 
 - Només per a Mac: millora interna. Els llocs, les contrasenyes i la configuració es conserven.
-
-### 0.9.3
-
-- L'avís d'una versió nova apareix davant de les altres finestres.
 
 ## Has trobat un error o vols una funció?
 

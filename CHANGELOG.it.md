@@ -1,5 +1,14 @@
 # Novità di NuAnda Orbita
 
+## 0.12.0
+
+- Assistente IA con la tua chiave di Anthropic, OpenAI, Google Gemini, Mistral, Groq, DeepSeek, OpenRouter o un altro servizio compatibile con OpenAI. Anche con programmi del tuo computer, come Ollama.
+- Modifiche recenti: annulli un file o un gruppo intero.
+- File eliminati: Orbita salva una copia di quello che cancelli sul server e puoi rimetterlo.
+- Controllo del sito dopo ogni modifica, con avviso se non si apre più. Serve l'indirizzo pubblico del sito.
+- Copia di sicurezza dell'elenco dei siti. Le password ci sono solo se proteggi il file con una password.
+- Una risposta sbagliata del server delle licenze non blocca più una licenza valida.
+
 ## 0.9.5
 
 - Un clic sul numero di versione nella barra in basso cerca gli aggiornamenti.

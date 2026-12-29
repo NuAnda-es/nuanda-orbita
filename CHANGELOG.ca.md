@@ -1,5 +1,14 @@
 # Novetats de NuAnda Orbita
 
+## 0.12.0
+
+- Assistent d'IA amb la teva pròpia clau d'Anthropic, OpenAI, Google Gemini, Mistral, Groq, DeepSeek, OpenRouter o un altre servei compatible amb OpenAI. També amb programes del teu ordinador, com ara Ollama.
+- Canvis recents: desfàs un fitxer o un grup sencer.
+- Fitxers eliminats: Orbita desa una còpia del que esborres al servidor i ho pots recuperar.
+- Comprovació del lloc després de cada canvi, amb avís si deixa d'obrir-se. Cal indicar l'adreça pública del lloc.
+- Còpia de seguretat de la llista de llocs. Les contrasenyes només s'hi inclouen si protegeixes el fitxer amb una contrasenya.
+- Una resposta errònia del servidor de llicències ja no bloqueja una llicència vàlida.
+
 ## 0.9.5
 
 - Fes clic al número de versió de la barra inferior per buscar actualitzacions.

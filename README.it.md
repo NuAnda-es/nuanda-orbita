@@ -38,7 +38,7 @@ La connessione al server avviene tramite SFTP o FTPS, e le connessioni di tutti 
 - Se la versione del server e la copia locale non coincidono, le confronti e scegli con quale lavorare.
 - Salvi sul server con un clic: le modifiche arrivano e la copia locale si aggiorna.
 - I permessi si cambiano dall'editor.
-- Prima di cancellare un file o spostarlo in un'altra cartella, l'applicazione chiede conferma.
+- Prima di cancellare un file o spostarlo in un'altra cartella, l'applicazione chiede conferma. Di quelli che cancelli salva una copia.
 
 ## Un'alternativa a Dreamweaver per modificare sul server
 
@@ -66,7 +66,7 @@ Se ciò che cerchi non è un programma per modificare pagine web ma qualcuno che
 - **Gestione dei siti con SFTP e FTPS.** Vedi i server in ordine alfabetico o nell'ordine che preferisci. Se vieni da Dreamweaver, puoi importare la configurazione dei tuoi siti.
 - **Server e copia locale a confronto.** Quando la versione del server e quella della copia locale non coincidono, le puoi confrontare e scegliere con quale proseguire.
 - **Salvare sul server con un clic.** Salvi un file remoto e le modifiche arrivano sul server, con la copia locale aggiornata nello stesso momento.
-- **Controllo dei file remoti.** I permessi si cambiano dallo stesso editor. E prima di cancellare un file o spostarlo in un'altra cartella, l'applicazione chiede conferma.
+- **Controllo dei file remoti.** I permessi si cambiano dallo stesso editor. Prima di cancellare un file, l'applicazione chiede conferma e ne salva una copia: puoi rimetterlo da Sito › File eliminati.
 
 ## Per chi è
 
@@ -119,9 +119,24 @@ L'installatore non ha ancora la firma a pagamento di Microsoft e di Apple, per q
 **Quanto costa rispetto a Dreamweaver?**  
 Orbita costa 69 € l'anno più IVA (83,49 € con il 21%). Dreamweaver costa 27 €/mese IVA compresa nel piano annuale, 324 € l'anno (prezzo di Adobe Spagna letto il 29/12/2026). Orbita non ha l'anteprima dal vivo per PHP né la progettazione visuale: se ti servono, Dreamweaver resta la scelta giusta.
 
+**Che cosa serve per usare l'intelligenza artificiale?**  
+Una chiave API di Anthropic (Claude), OpenAI (ChatGPT), Google Gemini, Mistral, Groq, DeepSeek, OpenRouter o un altro servizio compatibile con OpenAI. Paghi a quel servizio quello che usi; gli abbonamenti ChatGPT Plus e Claude Pro non comprendono la chiave. Funziona anche con un programma installato sul computer, come Ollama. L'IA è facoltativa: senza, il resto di Orbita funziona allo stesso modo.
+
+**Chi vede il codice che invio all'IA?**  
+Solo il servizio che hai scelto, secondo le sue condizioni. La domanda e il codice vanno direttamente dal tuo computer a quel servizio, senza passare da NuAnda. La chiave resta sul tuo computer e si invia solo a quel servizio.
+
 ## Novità
 
-**Versione attuale: 0.9.5.** Tutte le versioni: [CHANGELOG.it.md](CHANGELOG.it.md).
+**Versione attuale: 0.12.0.** Tutte le versioni: [CHANGELOG.it.md](CHANGELOG.it.md).
+
+### 0.12.0
+
+- Assistente IA con la tua chiave di Anthropic, OpenAI, Google Gemini, Mistral, Groq, DeepSeek, OpenRouter o un altro servizio compatibile con OpenAI. Anche con programmi del tuo computer, come Ollama.
+- Modifiche recenti: annulli un file o un gruppo intero.
+- File eliminati: Orbita salva una copia di quello che cancelli sul server e puoi rimetterlo.
+- Controllo del sito dopo ogni modifica, con avviso se non si apre più. Serve l'indirizzo pubblico del sito.
+- Copia di sicurezza dell'elenco dei siti. Le password ci sono solo se proteggi il file con una password.
+- Una risposta sbagliata del server delle licenze non blocca più una licenza valida.
 
 ### 0.9.5
 
@@ -131,10 +146,6 @@ Orbita costa 69 € l'anno più IVA (83,49 € con il 21%). Dreamweaver costa 27
 ### 0.9.4
 
 - Solo per Mac: miglioramento interno. Siti, password e impostazioni restano al loro posto.
-
-### 0.9.3
-
-- L'avviso di una versione nuova compare davanti alle altre finestre.
 
 ## Hai trovato un errore o vuoi una funzione?
 

@@ -38,7 +38,7 @@ La conexión al servidor va por SFTP o FTPS, y las conexiones de todos tus sitio
 - Si la versión del servidor y tu copia local no coinciden, las comparas y eliges con cuál trabajar.
 - Guardas en el servidor con un clic: los cambios suben y la copia local se actualiza.
 - Los permisos se cambian desde el editor.
-- Antes de borrar un archivo o moverlo a otra carpeta, la aplicación te pide confirmación.
+- Antes de borrar un archivo o moverlo a otra carpeta, la aplicación te pide confirmación. De los que borras guarda una copia.
 
 ## Una alternativa a Dreamweaver para editar en el servidor
 
@@ -66,7 +66,7 @@ Si lo que buscas no es un programa para editar páginas web sino alguien que cui
 - **Gestión de sitios con SFTP y FTPS.** Ves los servidores por orden alfabético o en el orden que tú prefieras. Si vienes de Dreamweaver, puedes importar la configuración de tus sitios.
 - **Servidor y copia local, comparados.** Cuando la versión del servidor y la de tu copia local no coinciden, puedes compararlas y elegir con cuál seguir.
 - **Guardar en el servidor con un clic.** Guardas un archivo remoto y los cambios suben al servidor, con la copia local actualizada a la vez.
-- **Control de archivos remotos.** Los permisos se cambian desde el propio editor. Y antes de borrar un archivo o moverlo de carpeta, la aplicación te pide confirmación.
+- **Control de archivos remotos.** Los permisos se cambian desde el propio editor. Antes de borrar un archivo, la aplicación te pide confirmación y guarda una copia: puedes recuperarlo desde Sitio › Archivos eliminados.
 
 ## Para quién es
 
@@ -116,9 +116,24 @@ El instalador todavía no lleva la firma de pago de Microsoft ni de Apple, por e
 **¿Cuánto cuesta frente a Dreamweaver?**  
 Orbita cuesta 69 € al año más IVA (83,49 € con el 21 %). Dreamweaver cuesta 27 €/mes con IVA en el plan anual, 324 € al año (precio de Adobe España consultado el 29/12/2026). Orbita no tiene vista en vivo para PHP ni diseño visual: si los necesitas, Dreamweaver sigue siendo la opción adecuada.
 
+**¿Qué necesito para usar la inteligencia artificial?**  
+Una clave API de Anthropic (Claude), OpenAI (ChatGPT), Google Gemini, Mistral, Groq, DeepSeek, OpenRouter u otro servicio compatible con OpenAI. Pagas a ese servicio por lo que usas; las suscripciones ChatGPT Plus y Claude Pro no incluyen la clave. También funciona con un programa instalado en tu ordenador, como Ollama. La IA es opcional: sin ella, el resto de Orbita funciona igual.
+
+**¿Quién ve el código que envío a la IA?**  
+Solo el servicio que hayas elegido, según sus condiciones. La pregunta y el código van directamente de tu ordenador a ese servicio, sin pasar por NuAnda. La clave se queda en tu ordenador y solo se envía a ese servicio.
+
 ## Novedades
 
-**Versión actual: 0.9.5.** Todas las versiones: [CHANGELOG.md](CHANGELOG.md).
+**Versión actual: 0.12.0.** Todas las versiones: [CHANGELOG.md](CHANGELOG.md).
+
+### 0.12.0
+
+- Asistente de IA con tu propia clave de Anthropic, OpenAI, Google Gemini, Mistral, Groq, DeepSeek, OpenRouter u otro servicio compatible con OpenAI. También con programas de tu ordenador, como Ollama.
+- Cambios recientes: deshaces un archivo o un grupo entero.
+- Archivos eliminados: Orbita guarda una copia de lo que borras en el servidor y puedes recuperarlo.
+- Comprobación del sitio después de cada cambio, con aviso si deja de abrirse. Hace falta indicar la dirección pública del sitio.
+- Copia de seguridad de la lista de sitios. Las contraseñas solo se incluyen si proteges el archivo con una contraseña.
+- Una respuesta errónea del servidor de licencias ya no bloquea una licencia válida.
 
 ### 0.9.5
 
@@ -128,10 +143,6 @@ Orbita cuesta 69 € al año más IVA (83,49 € con el 21 %). Dreamweaver cuest
 ### 0.9.4
 
 - Solo para Mac: mejora interna. Los sitios, las contraseñas y los ajustes se conservan.
-
-### 0.9.3
-
-- El aviso de una versión nueva aparece delante de las demás ventanas.
 
 ## ¿Has encontrado un error o quieres una función?
 
