@@ -96,14 +96,18 @@ Il programma si blocca finché non inserisci un codice di licenza. Se stavi lavo
 L'installatore non ha ancora la firma a pagamento di Microsoft e di Apple, per questo compare l'avviso. Aprilo solo se l'hai scaricato dal collegamento di NuAnda. Su Windows: «Ulteriori informazioni» e «Esegui comunque». Su Mac: Impostazioni di Sistema › Privacy e sicurezza › «Apri comunque».
 
 **Quanto costa rispetto a Dreamweaver?**  
-Orbita costa 69 € l'anno più IVA (83,49 € con il 21%). Dreamweaver costa 27 €/mese IVA compresa nel piano annuale, 324 € l'anno (prezzo di Adobe Spagna letto il 29/12/2026). Orbita non ha l'anteprima dal vivo per PHP né la progettazione visuale: se ti servono, Dreamweaver resta la scelta giusta.
+Orbita costa 69 € + IVA all'anno. Dreamweaver costa 27 €/mese IVA compresa nel piano annuale, 324 € l'anno (prezzo di Adobe Spagna letto il 29/12/2026). Orbita non ha l'anteprima dal vivo per PHP né la progettazione visuale: se ti servono, Dreamweaver resta la scelta giusta.
 
 **Chi vede il codice che invio all'IA?**  
 Solo il servizio che hai scelto, secondo le sue condizioni. Quando invii una domanda parte anche il file aperto; se scegli «Solo richiesta», no. I file con password, come configuration.php, non partono da soli. Tutto va direttamente dal tuo computer a quel servizio, senza passare da NuAnda. La chiave resta sul tuo computer e si invia solo a quel servizio. Se detti con il microfono, la voce diventa testo sul tuo computer e l'audio non viene inviato a nessuno.
 
 ## Novità
 
-**Versione attuale: 0.14.4.** Tutte le versioni: [CHANGELOG.it.md](CHANGELOG.it.md).
+**Versione attuale: 0.14.5.** Tutte le versioni: [CHANGELOG.it.md](CHANGELOG.it.md).
+
+### 0.14.5
+
+- Ricarica del credito IA: i pulsanti dicono «5 € + IVA», «10 € + IVA» e «20 € + IVA».
 
 ### 0.14.4
 
@@ -113,12 +117,6 @@ Solo il servizio che hai scelto, secondo le sue condizioni. Quando invii una dom
 
 - Aggancia la chat come i pannelli di Dreamweaver: trascinala sopra, sotto o accanto ai file, oppure tienila come linguetta.
 - La divisione tra i file e l'assistente si vede meglio.
-
-### 0.14.2
-
-- L'assistente IA ora sta sotto i file del server, nella stessa colonna, e il codice ha più spazio.
-- Clicca il titolo per chiudere il server o la chat: quello che resta aperto prende tutta la colonna. Con il pulsante » si chiude la colonna intera.
-- Puoi anche staccare la chat in una finestra sua, pure su un altro schermo, e aprire o chiudere ogni pannello dal menu Finestra.
 
 ## Hai trovato un errore o vuoi una funzione?
 

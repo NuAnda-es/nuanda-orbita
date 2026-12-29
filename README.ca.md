@@ -96,14 +96,18 @@ El programa es bloqueja fins que introdueixes un codi de llicència. Si estaves 
 L'instal·lador encara no porta la signatura de pagament de Microsoft ni d'Apple, i per això surt l'avís. Obre'l només si l'has descarregat des de l'enllaç de NuAnda. A Windows: «Més informació» i «Executa igualment». Al Mac: Configuració del Sistema › Privacitat i seguretat › «Obre igualment».
 
 **Quant costa comparat amb Dreamweaver?**  
-Orbita costa 69 € l'any més IVA (83,49 € amb el 21 %). Dreamweaver costa 27 €/mes amb IVA en el pla anual, 324 € l'any (preu d'Adobe Espanya consultat el 29/12/2026). Orbita no té vista en viu per a PHP ni disseny visual: si els necessites, Dreamweaver continua sent l'opció adequada.
+Orbita costa 69 € + IVA l'any. Dreamweaver costa 27 €/mes amb IVA en el pla anual, 324 € l'any (preu d'Adobe Espanya consultat el 29/12/2026). Orbita no té vista en viu per a PHP ni disseny visual: si els necessites, Dreamweaver continua sent l'opció adequada.
 
 **Qui veu el codi que envio a la IA?**  
 Només el servei que hagis triat, segons les seves condicions. En enviar una pregunta també s'envia el fitxer obert; si tries «Només la sol·licitud», no. Els fitxers amb contrasenyes, com configuration.php, no s'envien sols. Tot va directament del teu ordinador a aquest servei, sense passar per NuAnda. La clau es queda al teu ordinador i només s'envia a aquest servei. Si dictes amb el micròfon, la veu es converteix en text al teu ordinador i l'àudio no s'envia a ningú.
 
 ## Novetats
 
-**Versió actual: 0.14.4.** Totes les versions: [CHANGELOG.ca.md](CHANGELOG.ca.md).
+**Versió actual: 0.14.5.** Totes les versions: [CHANGELOG.ca.md](CHANGELOG.ca.md).
+
+### 0.14.5
+
+- Recàrrega del saldo d'IA: els botons indiquen «5 € + IVA», «10 € + IVA» i «20 € + IVA».
 
 ### 0.14.4
 
@@ -113,12 +117,6 @@ Només el servei que hagis triat, segons les seves condicions. En enviar una pre
 
 - Acobla el xat com els panells de Dreamweaver: arrossega'l damunt, sota o al costat dels fitxers, o deixa'l com a pestanya.
 - La separació entre els fitxers i l'assistent es veu millor.
-
-### 0.14.2
-
-- L'assistent d'IA és ara sota els fitxers del servidor, a la mateixa columna, i el codi té més espai.
-- Fes clic al títol per tancar el servidor o el xat: el que queda obert ocupa tota la columna. Amb el botó » es tanca la columna sencera.
-- També pots separar el xat en una finestra pròpia, fins i tot en una altra pantalla, i obrir o tancar cada tauler des del menú Finestra.
 
 ## Has trobat un error o vols una funció?
 

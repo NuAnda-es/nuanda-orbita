@@ -96,14 +96,18 @@ El programa se bloquea hasta que introduces un código de licencia. Si estabas t
 El instalador todavía no lleva la firma de pago de Microsoft ni de Apple, por eso aparece el aviso. Ábrelo solo si lo has descargado desde el enlace de NuAnda. En Windows: «Más información» y «Ejecutar de todas formas». En Mac: Ajustes del Sistema › Privacidad y seguridad › «Abrir igualmente».
 
 **¿Cuánto cuesta frente a Dreamweaver?**  
-Orbita cuesta 69 € al año más IVA (83,49 € con el 21 %). Dreamweaver cuesta 27 €/mes con IVA en el plan anual, 324 € al año (precio de Adobe España consultado el 29/12/2026). Orbita no tiene vista en vivo para PHP ni diseño visual: si los necesitas, Dreamweaver sigue siendo la opción adecuada.
+Orbita cuesta 69 € + IVA al año. Dreamweaver cuesta 27 €/mes con IVA en el plan anual, 324 € al año (precio de Adobe España consultado el 29/12/2026). Orbita no tiene vista en vivo para PHP ni diseño visual: si los necesitas, Dreamweaver sigue siendo la opción adecuada.
 
 **¿Quién ve el código que envío a la IA?**  
 Solo el servicio que hayas elegido, según sus condiciones. Al enviar una pregunta también se envía el archivo abierto; si eliges «Solo la petición», no. Los archivos con contraseñas, como configuration.php, no se envían solos. Todo va directamente de tu ordenador a ese servicio, sin pasar por NuAnda. La clave se queda en tu ordenador y solo se envía a ese servicio. Si dictas con el micrófono, la voz se convierte en texto en tu ordenador y el audio no se envía a nadie.
 
 ## Novedades
 
-**Versión actual: 0.14.4.** Todas las versiones: [CHANGELOG.md](CHANGELOG.md).
+**Versión actual: 0.14.5.** Todas las versiones: [CHANGELOG.md](CHANGELOG.md).
+
+### 0.14.5
+
+- Recarga del saldo de IA: los botones indican «5 € + IVA», «10 € + IVA» y «20 € + IVA».
 
 ### 0.14.4
 
@@ -113,12 +117,6 @@ Solo el servicio que hayas elegido, según sus condiciones. Al enviar una pregun
 
 - Acopla el chat como los paneles de Dreamweaver: arrástralo encima, debajo o al lado de los archivos, o déjalo como pestaña.
 - La separación entre los archivos y el asistente se ve mejor.
-
-### 0.14.2
-
-- El asistente de IA está ahora debajo de los archivos del servidor, en la misma columna, y el código tiene más espacio.
-- Haz clic en el título para cerrar el servidor o el chat: el que queda abierto ocupa toda la columna. Con el botón » se cierra la columna entera.
-- También puedes separar el chat en una ventana propia, incluso en otra pantalla, y abrir o cerrar cada panel desde el menú Ventana.
 
 ## ¿Has encontrado un error o quieres una función?
 

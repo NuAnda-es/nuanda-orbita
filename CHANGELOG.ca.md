@@ -1,5 +1,9 @@
 # Novetats de NuAnda Orbita
 
+## 0.14.5
+
+- Recàrrega del saldo d'IA: els botons indiquen «5 € + IVA», «10 € + IVA» i «20 € + IVA».
+
 ## 0.14.4
 
 - Si cancel·les una sol·licitud pagada amb saldo d'IA, el missatge explica què es paga: el text enviat i la feina ja feta pel model.

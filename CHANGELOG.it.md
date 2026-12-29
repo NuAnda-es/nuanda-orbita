@@ -1,5 +1,9 @@
 # Novità di NuAnda Orbita
 
+## 0.14.5
+
+- Ricarica del credito IA: i pulsanti dicono «5 € + IVA», «10 € + IVA» e «20 € + IVA».
+
 ## 0.14.4
 
 - Se annulli una richiesta pagata con il credito IA, il messaggio spiega che cosa si paga: il testo inviato e il lavoro già fatto dal modello.
