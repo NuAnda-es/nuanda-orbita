@@ -1,5 +1,9 @@
 # Novedades de NuAnda Orbita
 
+## 0.14.4
+
+- Si cancelas una solicitud pagada con saldo de IA, el mensaje explica qué se paga: el texto enviado y el trabajo ya hecho por el modelo.
+
 ## 0.14.3
 
 - Acopla el chat como los paneles de Dreamweaver: arrástralo encima, debajo o al lado de los archivos, o déjalo como pestaña.

@@ -103,7 +103,11 @@ Només el servei que hagis triat, segons les seves condicions. En enviar una pre
 
 ## Novetats
 
-**Versió actual: 0.14.3.** Totes les versions: [CHANGELOG.ca.md](CHANGELOG.ca.md).
+**Versió actual: 0.14.4.** Totes les versions: [CHANGELOG.ca.md](CHANGELOG.ca.md).
+
+### 0.14.4
+
+- Si cancel·les una sol·licitud pagada amb saldo d'IA, el missatge explica què es paga: el text enviat i la feina ja feta pel model.
 
 ### 0.14.3
 
@@ -115,12 +119,6 @@ Només el servei que hagis triat, segons les seves condicions. En enviar una pre
 - L'assistent d'IA és ara sota els fitxers del servidor, a la mateixa columna, i el codi té més espai.
 - Fes clic al títol per tancar el servidor o el xat: el que queda obert ocupa tota la columna. Amb el botó » es tanca la columna sencera.
 - També pots separar el xat en una finestra pròpia, fins i tot en una altra pantalla, i obrir o tancar cada tauler des del menú Finestra.
-
-### 0.14.0
-
-- L'assistent d'IA té un disseny nou, amb les línies tretes i afegides en vermell i verd.
-- També pots parlar en lloc d'escriure: prem el micròfon, parla i revisa el text abans d'enviar-lo.
-- La primera vegada, i només si ho acceptes, es descarreguen 252 MB des de huggingface.co; després el reconeixement de veu funciona al teu ordinador i la teva veu no s'envia a ningú.
 
 ## Has trobat un error o vols una funció?
 

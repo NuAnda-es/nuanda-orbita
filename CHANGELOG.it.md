@@ -1,5 +1,9 @@
 # Novità di NuAnda Orbita
 
+## 0.14.4
+
+- Se annulli una richiesta pagata con il credito IA, il messaggio spiega che cosa si paga: il testo inviato e il lavoro già fatto dal modello.
+
 ## 0.14.3
 
 - Aggancia la chat come i pannelli di Dreamweaver: trascinala sopra, sotto o accanto ai file, oppure tienila come linguetta.

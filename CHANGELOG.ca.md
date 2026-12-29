@@ -1,5 +1,9 @@
 # Novetats de NuAnda Orbita
 
+## 0.14.4
+
+- Si cancel·les una sol·licitud pagada amb saldo d'IA, el missatge explica què es paga: el text enviat i la feina ja feta pel model.
+
 ## 0.14.3
 
 - Acobla el xat com els panells de Dreamweaver: arrossega'l damunt, sota o al costat dels fitxers, o deixa'l com a pestanya.
