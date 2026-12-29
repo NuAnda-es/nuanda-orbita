@@ -1,8 +1,14 @@
 # Novità di NuAnda Orbita
 
+## 0.14.2
+
+- L'assistente IA ora sta sotto i file del server, nella stessa colonna, e il codice ha più spazio.
+- Clicca il titolo per chiudere il server o la chat: quello che resta aperto prende tutta la colonna. Con il pulsante » si chiude la colonna intera.
+- Puoi anche staccare la chat in una finestra sua, pure su un altro schermo, e aprire o chiudere ogni pannello dal menu Finestra.
+
 ## 0.14.0
 
-- L'assistente IA ha un aspetto nuovo: una colonna a destra, con le righe tolte e aggiunte in rosso e in verde.
+- L'assistente IA ha un aspetto nuovo, con le righe tolte e aggiunte in rosso e in verde.
 - Puoi anche parlare invece di scrivere: premi il microfono, parla e rileggi il testo prima di inviarlo.
 - La prima volta, e solo se accetti, si scaricano 252 MB da huggingface.co; poi il riconoscimento vocale funziona sul tuo computer e la tua voce non viene inviata a nessuno.
 

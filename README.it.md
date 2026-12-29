@@ -103,11 +103,17 @@ Solo il servizio che hai scelto, secondo le sue condizioni. Quando invii una dom
 
 ## Novità
 
-**Versione attuale: 0.14.0.** Tutte le versioni: [CHANGELOG.it.md](CHANGELOG.it.md).
+**Versione attuale: 0.14.2.** Tutte le versioni: [CHANGELOG.it.md](CHANGELOG.it.md).
+
+### 0.14.2
+
+- L'assistente IA ora sta sotto i file del server, nella stessa colonna, e il codice ha più spazio.
+- Clicca il titolo per chiudere il server o la chat: quello che resta aperto prende tutta la colonna. Con il pulsante » si chiude la colonna intera.
+- Puoi anche staccare la chat in una finestra sua, pure su un altro schermo, e aprire o chiudere ogni pannello dal menu Finestra.
 
 ### 0.14.0
 
-- L'assistente IA ha un aspetto nuovo: una colonna a destra, con le righe tolte e aggiunte in rosso e in verde.
+- L'assistente IA ha un aspetto nuovo, con le righe tolte e aggiunte in rosso e in verde.
 - Puoi anche parlare invece di scrivere: premi il microfono, parla e rileggi il testo prima di inviarlo.
 - La prima volta, e solo se accetti, si scaricano 252 MB da huggingface.co; poi il riconoscimento vocale funziona sul tuo computer e la tua voce non viene inviata a nessuno.
 
@@ -117,15 +123,6 @@ Solo il servizio che hai scelto, secondo le sue condizioni. Quando invii una dom
 - Modifica solo le righe necessarie e te le mostra prima di applicarle.
 - Le pagine intere si aprono in una scheda nuova con l'anteprima accanto.
 - I file con password, come configuration.php, non partono da soli.
-
-### 0.12.0
-
-- Assistente IA con la tua chiave di Anthropic, OpenAI, Google Gemini, Mistral, Groq, DeepSeek, OpenRouter o un altro servizio compatibile con OpenAI. Anche con programmi del tuo computer, come Ollama.
-- Modifiche recenti: annulli un file o un gruppo intero.
-- File eliminati: Orbita salva una copia di quello che cancelli sul server e puoi rimetterlo.
-- Controllo del sito dopo ogni modifica, con avviso se non si apre più. Serve l'indirizzo pubblico del sito.
-- Copia di sicurezza dell'elenco dei siti. Le password ci sono solo se proteggi il file con una password.
-- Una risposta sbagliata del server delle licenze non blocca più una licenza valida.
 
 ## Hai trovato un errore o vuoi una funzione?
 

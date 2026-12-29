@@ -103,11 +103,17 @@ Només el servei que hagis triat, segons les seves condicions. En enviar una pre
 
 ## Novetats
 
-**Versió actual: 0.14.0.** Totes les versions: [CHANGELOG.ca.md](CHANGELOG.ca.md).
+**Versió actual: 0.14.2.** Totes les versions: [CHANGELOG.ca.md](CHANGELOG.ca.md).
+
+### 0.14.2
+
+- L'assistent d'IA és ara sota els fitxers del servidor, a la mateixa columna, i el codi té més espai.
+- Fes clic al títol per tancar el servidor o el xat: el que queda obert ocupa tota la columna. Amb el botó » es tanca la columna sencera.
+- També pots separar el xat en una finestra pròpia, fins i tot en una altra pantalla, i obrir o tancar cada tauler des del menú Finestra.
 
 ### 0.14.0
 
-- L'assistent d'IA té un disseny nou: una columna a la dreta, amb les línies tretes i afegides en vermell i verd.
+- L'assistent d'IA té un disseny nou, amb les línies tretes i afegides en vermell i verd.
 - També pots parlar en lloc d'escriure: prem el micròfon, parla i revisa el text abans d'enviar-lo.
 - La primera vegada, i només si ho acceptes, es descarreguen 252 MB des de huggingface.co; després el reconeixement de veu funciona al teu ordinador i la teva veu no s'envia a ningú.
 
@@ -117,15 +123,6 @@ Només el servei que hagis triat, segons les seves condicions. En enviar una pre
 - Modifica només les línies necessàries i te les ensenya abans d'aplicar-les.
 - Les pàgines senceres s'obren en una pestanya nova amb la previsualització al costat.
 - Els fitxers amb contrasenyes, com configuration.php, no s'envien sols.
-
-### 0.12.0
-
-- Assistent d'IA amb la teva pròpia clau d'Anthropic, OpenAI, Google Gemini, Mistral, Groq, DeepSeek, OpenRouter o un altre servei compatible amb OpenAI. També amb programes del teu ordinador, com ara Ollama.
-- Canvis recents: desfàs un fitxer o un grup sencer.
-- Fitxers eliminats: Orbita desa una còpia del que esborres al servidor i ho pots recuperar.
-- Comprovació del lloc després de cada canvi, amb avís si deixa d'obrir-se. Cal indicar l'adreça pública del lloc.
-- Còpia de seguretat de la llista de llocs. Les contrasenyes només s'hi inclouen si protegeixes el fitxer amb una contrasenya.
-- Una resposta errònia del servidor de llicències ja no bloqueja una llicència vàlida.
 
 ## Has trobat un error o vols una funció?
 
