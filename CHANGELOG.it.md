@@ -1,5 +1,12 @@
 # Novità di NuAnda Orbita
 
+## 0.13.1
+
+- L'assistente IA legge il file aperto, anche con le modifiche non salvate: chiedigli che cosa fa o chiedi un cambiamento.
+- Modifica solo le righe necessarie e te le mostra prima di applicarle.
+- Le pagine intere si aprono in una scheda nuova con l'anteprima accanto.
+- I file con password, come configuration.php, non partono da soli.
+
 ## 0.12.0
 
 - Assistente IA con la tua chiave di Anthropic, OpenAI, Google Gemini, Mistral, Groq, DeepSeek, OpenRouter o un altro servizio compatibile con OpenAI. Anche con programmi del tuo computer, come Ollama.

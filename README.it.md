@@ -123,11 +123,18 @@ Orbita costa 69 € l'anno più IVA (83,49 € con il 21%). Dreamweaver costa 27
 Una chiave API di Anthropic (Claude), OpenAI (ChatGPT), Google Gemini, Mistral, Groq, DeepSeek, OpenRouter o un altro servizio compatibile con OpenAI. Paghi a quel servizio quello che usi; gli abbonamenti ChatGPT Plus e Claude Pro non comprendono la chiave. Funziona anche con un programma installato sul computer, come Ollama. L'IA è facoltativa: senza, il resto di Orbita funziona allo stesso modo.
 
 **Chi vede il codice che invio all'IA?**  
-Solo il servizio che hai scelto, secondo le sue condizioni. La domanda e il codice vanno direttamente dal tuo computer a quel servizio, senza passare da NuAnda. La chiave resta sul tuo computer e si invia solo a quel servizio.
+Solo il servizio che hai scelto, secondo le sue condizioni. Quando invii una domanda parte anche il file aperto; se scegli «Solo richiesta», no. I file con password, come configuration.php, non partono da soli. Tutto va direttamente dal tuo computer a quel servizio, senza passare da NuAnda. La chiave resta sul tuo computer e si invia solo a quel servizio.
 
 ## Novità
 
-**Versione attuale: 0.12.0.** Tutte le versioni: [CHANGELOG.it.md](CHANGELOG.it.md).
+**Versione attuale: 0.13.1.** Tutte le versioni: [CHANGELOG.it.md](CHANGELOG.it.md).
+
+### 0.13.1
+
+- L'assistente IA legge il file aperto, anche con le modifiche non salvate: chiedigli che cosa fa o chiedi un cambiamento.
+- Modifica solo le righe necessarie e te le mostra prima di applicarle.
+- Le pagine intere si aprono in una scheda nuova con l'anteprima accanto.
+- I file con password, come configuration.php, non partono da soli.
 
 ### 0.12.0
 
@@ -142,10 +149,6 @@ Solo il servizio che hai scelto, secondo le sue condizioni. La domanda e il codi
 
 - Un clic sul numero di versione nella barra in basso cerca gli aggiornamenti.
 - Su Windows, aggiornamento più sicuro: se qualcosa non riesce, resta la versione di prima, intera.
-
-### 0.9.4
-
-- Solo per Mac: miglioramento interno. Siti, password e impostazioni restano al loro posto.
 
 ## Hai trovato un errore o vuoi una funzione?
 

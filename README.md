@@ -120,11 +120,18 @@ Orbita cuesta 69 € al año más IVA (83,49 € con el 21 %). Dreamweaver cuest
 Una clave API de Anthropic (Claude), OpenAI (ChatGPT), Google Gemini, Mistral, Groq, DeepSeek, OpenRouter u otro servicio compatible con OpenAI. Pagas a ese servicio por lo que usas; las suscripciones ChatGPT Plus y Claude Pro no incluyen la clave. También funciona con un programa instalado en tu ordenador, como Ollama. La IA es opcional: sin ella, el resto de Orbita funciona igual.
 
 **¿Quién ve el código que envío a la IA?**  
-Solo el servicio que hayas elegido, según sus condiciones. La pregunta y el código van directamente de tu ordenador a ese servicio, sin pasar por NuAnda. La clave se queda en tu ordenador y solo se envía a ese servicio.
+Solo el servicio que hayas elegido, según sus condiciones. Al enviar una pregunta también se envía el archivo abierto; si eliges «Solo la petición», no. Los archivos con contraseñas, como configuration.php, no se envían solos. Todo va directamente de tu ordenador a ese servicio, sin pasar por NuAnda. La clave se queda en tu ordenador y solo se envía a ese servicio.
 
 ## Novedades
 
-**Versión actual: 0.12.0.** Todas las versiones: [CHANGELOG.md](CHANGELOG.md).
+**Versión actual: 0.13.1.** Todas las versiones: [CHANGELOG.md](CHANGELOG.md).
+
+### 0.13.1
+
+- El asistente de IA lee el archivo que tienes abierto, también con los cambios sin guardar: pregúntale qué hace o pídele un cambio.
+- Modifica solo las líneas necesarias y te las enseña antes de aplicarlas.
+- Las páginas enteras se abren en una pestaña nueva con la vista previa al lado.
+- Los archivos con contraseñas, como configuration.php, no se envían solos.
 
 ### 0.12.0
 
@@ -139,10 +146,6 @@ Solo el servicio que hayas elegido, según sus condiciones. La pregunta y el có
 
 - Haz clic en el número de versión de la barra inferior para buscar actualizaciones.
 - En Windows, actualización más segura: si algo falla, se conserva entera la versión anterior.
-
-### 0.9.4
-
-- Solo para Mac: mejora interna. Los sitios, las contraseñas y los ajustes se conservan.
 
 ## ¿Has encontrado un error o quieres una función?
 

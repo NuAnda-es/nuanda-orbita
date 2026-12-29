@@ -123,11 +123,18 @@ Orbita costa 69 € l'any més IVA (83,49 € amb el 21 %). Dreamweaver costa 27
 Una clau API d'Anthropic (Claude), OpenAI (ChatGPT), Google Gemini, Mistral, Groq, DeepSeek, OpenRouter o un altre servei compatible amb OpenAI. Pagues a aquest servei el que fas servir; les subscripcions ChatGPT Plus i Claude Pro no inclouen la clau. També funciona amb un programa instal·lat a l'ordinador, com ara Ollama. La IA és opcional: sense ella, la resta d'Orbita funciona igual.
 
 **Qui veu el codi que envio a la IA?**  
-Només el servei que hagis triat, segons les seves condicions. La pregunta i el codi van directament del teu ordinador a aquest servei, sense passar per NuAnda. La clau es queda al teu ordinador i només s'envia a aquest servei.
+Només el servei que hagis triat, segons les seves condicions. En enviar una pregunta també s'envia el fitxer obert; si tries «Només la sol·licitud», no. Els fitxers amb contrasenyes, com configuration.php, no s'envien sols. Tot va directament del teu ordinador a aquest servei, sense passar per NuAnda. La clau es queda al teu ordinador i només s'envia a aquest servei.
 
 ## Novetats
 
-**Versió actual: 0.12.0.** Totes les versions: [CHANGELOG.ca.md](CHANGELOG.ca.md).
+**Versió actual: 0.13.1.** Totes les versions: [CHANGELOG.ca.md](CHANGELOG.ca.md).
+
+### 0.13.1
+
+- L'assistent d'IA llegeix el fitxer que tens obert, també amb els canvis sense desar: pregunta-li què fa o demana-li un canvi.
+- Modifica només les línies necessàries i te les ensenya abans d'aplicar-les.
+- Les pàgines senceres s'obren en una pestanya nova amb la previsualització al costat.
+- Els fitxers amb contrasenyes, com configuration.php, no s'envien sols.
 
 ### 0.12.0
 
@@ -142,10 +149,6 @@ Només el servei que hagis triat, segons les seves condicions. La pregunta i el 
 
 - Fes clic al número de versió de la barra inferior per buscar actualitzacions.
 - A Windows, actualització més segura: si alguna cosa falla, es conserva sencera la versió anterior.
-
-### 0.9.4
-
-- Només per a Mac: millora interna. Els llocs, les contrasenyes i la configuració es conserven.
 
 ## Has trobat un error o vols una funció?
 

@@ -1,5 +1,12 @@
 # Novetats de NuAnda Orbita
 
+## 0.13.1
+
+- L'assistent d'IA llegeix el fitxer que tens obert, també amb els canvis sense desar: pregunta-li què fa o demana-li un canvi.
+- Modifica només les línies necessàries i te les ensenya abans d'aplicar-les.
+- Les pàgines senceres s'obren en una pestanya nova amb la previsualització al costat.
+- Els fitxers amb contrasenyes, com configuration.php, no s'envien sols.
+
 ## 0.12.0
 
 - Assistent d'IA amb la teva pròpia clau d'Anthropic, OpenAI, Google Gemini, Mistral, Groq, DeepSeek, OpenRouter o un altre servei compatible amb OpenAI. També amb programes del teu ordinador, com ara Ollama.
