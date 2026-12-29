@@ -48,7 +48,7 @@ Ogni progetto salva i file in una cartella locale dedicata. Hai sempre sul compu
 
 ## Editor web per Mac e Windows
 
-NuAnda Orbita funziona su Windows e su macOS, compresi i Mac con chip Apple. Puoi creare un file sul computer e lavorare senza connessione. Quando vuoi pubblicarlo, ti colleghi al sito di destinazione e scegli «Salva sul server».
+NuAnda Orbita funziona su Windows e sui Mac con chip Apple, con macOS 13 o successivo. Puoi creare un file sul computer e lavorare senza connessione. Quando vuoi pubblicarlo, ti colleghi al sito di destinazione e scegli «Salva sul server».
 
 Se ciò che cerchi non è un programma per modificare pagine web ma qualcuno che si prenda cura del tuo sito, guarda il nostro servizio di manutenzione del sito web.
 
@@ -105,10 +105,19 @@ Sì, puoi creare un file sul computer e lavorare senza connessione. Quando vuoi 
 In italiano, spagnolo e catalano. Su Windows scegli la lingua all'inizio dell'installazione, sul Mac si usa quella del sistema. Poi puoi cambiarla da Strumenti › Lingua.
 
 **Su quali sistemi funziona?**  
-Su Windows e su macOS, Mac con chip Apple compresi.
+Su Windows 10 e 11, e sui Mac con chip Apple (M1 o successivo) con macOS 13 o successivo. Non funziona sui Mac con processore Intel.
 
 **Si può adattare alle esigenze della mia azienda?**  
 Su richiesta sì: adattiamo il programma o ne realizziamo una versione su misura per le tue esigenze, con il servizio di software su misura.
+
+**Che cosa succede quando finisce la prova?**  
+Il programma si blocca finché non inserisci un codice di licenza. Se stavi lavorando, prima puoi salvare quello che hai aperto. File e siti non si cancellano.
+
+**Windows o Mac mi avvisano quando apro l'installatore. Che cosa faccio?**  
+L'installatore non ha ancora la firma a pagamento di Microsoft e di Apple, per questo compare l'avviso. Aprilo solo se l'hai scaricato dal collegamento di NuAnda. Su Windows: «Ulteriori informazioni» e «Esegui comunque». Su Mac: Impostazioni di Sistema › Privacy e sicurezza › «Apri comunque».
+
+**Quanto costa rispetto a Dreamweaver?**  
+Orbita costa 69 € l'anno più IVA (83,49 € con il 21%). Dreamweaver costa 27 €/mese IVA compresa nel piano annuale, 324 € l'anno (prezzo di Adobe Spagna letto il 29/12/2026). Orbita non ha l'anteprima dal vivo per PHP né la progettazione visuale: se ti servono, Dreamweaver resta la scelta giusta.
 
 ## Novità
 

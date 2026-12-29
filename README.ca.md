@@ -48,7 +48,7 @@ Cada projecte desa els fitxers en una carpeta local pròpia. Sempre tens a l'ord
 
 ## Editor web per a Mac i Windows
 
-NuAnda Orbita funciona a Windows i a macOS, inclosos els Mac amb xip Apple. Pots crear un fitxer a l'ordinador i treballar sense connexió. Quan el vulguis publicar, et connectes al lloc de destinació i tries «Desa al servidor».
+NuAnda Orbita funciona a Windows i als Mac amb xip Apple, amb macOS 13 o posterior. Pots crear un fitxer a l'ordinador i treballar sense connexió. Quan el vulguis publicar, et connectes al lloc de destinació i tries «Desa al servidor».
 
 Si el que busques no és un programa per editar pàgines web sinó algú que cuidi la teva, mira el nostre servei de manteniment de pàgines web.
 
@@ -105,10 +105,19 @@ Sí, pots crear un fitxer a l'ordinador i treballar sense connexió. Quan el vul
 En català, castellà i italià. A Windows tries la llengua en començar la instal·lació i al Mac es fa servir la del sistema. Després la pots canviar a Eines › Llengua.
 
 **En quins sistemes funciona?**  
-A Windows i a macOS, Mac amb xip Apple inclosos.
+A Windows 10 i 11, i als Mac amb xip Apple (M1 o posterior) amb macOS 13 o posterior. No funciona als Mac amb processador Intel.
 
 **Es pot adaptar a les necessitats de la meva empresa?**  
 Sí. Si ens ho demanes, adaptem el programa o en fem una versió a mida per a les teves necessitats. Ho fem amb el servei de programari a mida.
+
+**Què passa quan s'acaba la prova?**  
+El programa es bloqueja fins que introdueixes un codi de llicència. Si estaves treballant, abans pots desar el que tens obert. Els teus fitxers i llocs no s'esborren.
+
+**Windows o Mac m'avisen en obrir l'instal·lador. Què faig?**  
+L'instal·lador encara no porta la signatura de pagament de Microsoft ni d'Apple, i per això surt l'avís. Obre'l només si l'has descarregat des de l'enllaç de NuAnda. A Windows: «Més informació» i «Executa igualment». Al Mac: Configuració del Sistema › Privacitat i seguretat › «Obre igualment».
+
+**Quant costa comparat amb Dreamweaver?**  
+Orbita costa 69 € l'any més IVA (83,49 € amb el 21 %). Dreamweaver costa 27 €/mes amb IVA en el pla anual, 324 € l'any (preu d'Adobe Espanya consultat el 29/12/2026). Orbita no té vista en viu per a PHP ni disseny visual: si els necessites, Dreamweaver continua sent l'opció adequada.
 
 ## Novetats
 

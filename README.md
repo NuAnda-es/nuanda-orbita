@@ -48,7 +48,7 @@ Cada proyecto guarda sus archivos en su propia carpeta local. Siempre tienes en 
 
 ## Editor web para Mac y Windows
 
-NuAnda Orbita funciona en Windows y en macOS, incluidos los Mac con chip Apple. Puedes crear un archivo en tu ordenador y trabajar sin conexión. Cuando quieras publicarlo, te conectas al sitio de destino y eliges «Guardar en el servidor».
+NuAnda Orbita funciona en Windows y en los Mac con chip Apple, con macOS 13 o posterior. Puedes crear un archivo en tu ordenador y trabajar sin conexión. Cuando quieras publicarlo, te conectas al sitio de destino y eliges «Guardar en el servidor».
 
 Si lo que buscas no es un programa para editar páginas web sino alguien que cuide la tuya, mira nuestro servicio de mantenimiento de páginas web.
 
@@ -105,7 +105,16 @@ Sí, puedes crear un archivo en tu ordenador y trabajar sin conexión. Cuando qu
 En español, catalán e italiano. En Windows eliges el idioma al empezar la instalación y en Mac se usa el del sistema. Después lo puedes cambiar en Herramientas › Idioma.
 
 **¿En qué sistemas funciona?**  
-En Windows y en macOS, Mac con chip Apple incluidos.
+En Windows 10 y 11, y en los Mac con chip Apple (M1 o posterior) con macOS 13 o posterior. No funciona en los Mac con procesador Intel.
+
+**¿Qué pasa cuando termina la prueba?**  
+El programa se bloquea hasta que introduces un código de licencia. Si estabas trabajando, antes puedes guardar lo que tienes abierto. Tus archivos y sitios no se borran.
+
+**Windows o Mac me avisan al abrir el instalador. ¿Qué hago?**  
+El instalador todavía no lleva la firma de pago de Microsoft ni de Apple, por eso aparece el aviso. Ábrelo solo si lo has descargado desde el enlace de NuAnda. En Windows: «Más información» y «Ejecutar de todas formas». En Mac: Ajustes del Sistema › Privacidad y seguridad › «Abrir igualmente».
+
+**¿Cuánto cuesta frente a Dreamweaver?**  
+Orbita cuesta 69 € al año más IVA (83,49 € con el 21 %). Dreamweaver cuesta 27 €/mes con IVA en el plan anual, 324 € al año (precio de Adobe España consultado el 29/12/2026). Orbita no tiene vista en vivo para PHP ni diseño visual: si los necesitas, Dreamweaver sigue siendo la opción adecuada.
 
 ## Novedades
 
